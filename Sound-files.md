@@ -118,3 +118,118 @@ All files: Ogg data, Vorbis audio, mono, 16000 Hz, most around 56000 bps
 200.ogg: *Shutdown sound*
 ```
 </details>
+
+## FW 1093
+
+<details>
+<summary>Click to expand!</summary>
+
+```
+Dreame D9 FW 1093 english audio files content
+
+All files: Ogg data, Vorbis audio, mono, 16000 Hz, ~99992 bps, created by: Xiph.Org libVorbis I (1.3.2)
+
+0.ogg: *Startup sound*
+1.ogg: Waiting for the network configuration.
+2.ogg: Unable to connect to the wifi network. Please check wifi password and try again later.
+3.ogg: Unable to connect to the server. Please check your local network and try again later.
+4.ogg: Robot has exited network configuration mode.
+5.ogg: Network connected successfully.
+6.ogg: Network connection failed. Please try again later.
+7.ogg: Start cleaning.
+8.ogg: Start spot cleaning.
+9.ogg: Start scheduled cleaning.
+10.ogg: Start resuming cleaning.
+11.ogg: Paused.
+12.ogg: Cleaning task completed.
+13.ogg: Returning to the dock to charge.
+14.ogg: Low battery. Returning to the dock to charge. Robot will resume working after charging.
+15.ogg: *missing*
+16.ogg: *missing*
+17.ogg: Please move robot to the dock to charge.
+18.ogg: Charging.
+19.ogg: Please move robot from the dock before turning it off.
+20.ogg: Low battery.
+21.ogg: Low battery. Robot will turn off.
+22.ogg: Please move robot to an area that needs to be cleaned.
+23.ogg: Water tank has been installed.
+24.ogg: Please check whether water tank is installed properly.
+25.ogg: Low battery. Unable to carry out the scheduled cleanup.
+26.ogg: Restoring to factory settings.
+27.ogg: Updating. Taking about five minutes. Do not turn off nor start a cleaning task.
+28.ogg: Updated successfully.
+29.ogg: Update failed, please try again.
+30.ogg: Positioning, please wait.
+31.ogg: Positioning failed. Map is invalid. Robot will start a new cleanup.
+32.ogg: *missing*
+33.ogg: Visual navigation sensor error. Please wipe it clean and restart.
+34.ogg: Dustbin not installed. Please install it.
+35.ogg: Main brush error. Please check and clean it.
+36.ogg: Side brush error. Please check and clean it.
+37.ogg: Right wheel error. Please check and clean it.
+38.ogg: Left wheel error. Please check and clean it.
+39.ogg: Please clean cliff sensor.
+40.ogg: Robot stuck. Please move it to a new position to restart.
+41.ogg: Robot's wheels suspended. Please move robot back on the ground.
+42.ogg: Please check and clean filter.
+43.ogg: Bumper error. Please gently tap to see if it rebounds.
+44.ogg: Error. Please check the user manual or contact customer service.
+45.ogg: I am here.
+46.ogg: Robot and phone connected. Please return to App to wait for the result.
+47.ogg: Start charging.
+48.ogg: Low battery. Returning to the dock.
+49.ogg: High intensity magnetic field detected. Please move robot away and restart.
+50.ogg: Charging error. Please clean charging contacts.
+51.ogg: Battery overheating or overcooling. Please wait until the battery's temperature returns to normal. Then continue to use.
+52.ogg: Robot tilted. Please put it on a level ground to restart.
+53.ogg: Virtual no-go zone detected. Please move robot away and restart.
+54.ogg: Positioning succeeded. Resuming cleaning.
+55.ogg: Positioning succeeded. Resuming returning to the dock.
+56.ogg: Start selected room cleaning.
+57.ogg: Start zoned cleaning.
+58.ogg: Proceed with cleaning task.
+59.ogg: Mopping completed. Please remove water tank timely.
+60.ogg: Optical flow sensor error. Please wipe the optical flow sensor clean and restart.
+61.ogg: Start mopping.
+62.ogg: Start remote control cleaning.
+63.ogg: Water tank has been removed.
+64.ogg: Positioning failed. Map is invalid. Robot will return to dock.
+65.ogg: Resume returning to the dock.
+66.ogg: Filter worn out. Please replace it timely.
+67.ogg: Side brush worn out. Please replace it timely.
+68.ogg: Main brush worn out. Please replace it timely.
+69.ogg: Cleanup path blocked. Please move robot to a new position to restart.
+70.ogg: Please remove and clean mop pad.
+71.ogg: *missing*
+72.ogg: Please check whether laser distance sensor cover is jammed.
+73.ogg: Edge sensor error. Please check and clean it.
+74.ogg: *missing*
+75.ogg: Filter may not be dry or may be blocked.
+76.ogg: *missing*
+77.ogg: Please start robot in non-carpet area.
+78.ogg: Please clean 3D obstacle avoidance sensor.
+79.ogg: 3D obstacle avoidance sensor error. Please restart robot or contact customer service.
+80.ogg: *missing*
+81.ogg: Ultrasonic sensor error. Please restart robot or contact customer service.
+82.ogg: Start mapping.
+83.ogg: Proceed with mapping.
+84.ogg: Mapping completed.
+85.ogg: Positioning succeeded. Proceeding with mapping.
+86.ogg: Positioning failed. Restarting mapping.
+87.ogg: Low battery. Returning to the dock.
+88.ogg: Enter remote control mode.
+89.ogg: Resume recharging.
+90.ogg: Proceed with cleaning task.
+91.ogg-104.ogg: *missing*
+105.ogg: Start cleaning.
+106.ogg-115.ogg: *missing*
+116.ogg: Child lock on. Buttons locked.
+117.ogg: Child lock off. Buttons unlocked.
+118.ogg: Buttons locked. Press and hold the dock button to unlock.
+119.ogg: Buttons locked.
+120.ogg: Buttons unlocked.
+121.ogg: The robot and the phone are connected. Please return to the Fantic app and wait for the network connection to complete.
+122.ogg: Continuous positioning, please wait.
+200.ogg: *Shutdown sound*
+```
+</details>
